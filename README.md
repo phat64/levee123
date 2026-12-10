@@ -5,3 +5,8 @@ Je veux dire tous les employés ou ex employés ou ‘presque employé’ ou alt
 Negativité inclus fausse promesse d une récompense ou mensonge négatif sur un résultat ou sur une compétence ou non paiement ou ‘sous paiement horaire’ ou paiement en retard volontairement ou se faire passer pour l auteur de ce que j ai fait /dis ou autre…
 
 (entreprises, sous-entreprises et subsidiaries inclus)
+
+
+---
+
+Pour chaque personne en âge de la retraite (ou grand-père) qui va donner des aides ou va subventionner ou va financer des sommes élevés à partir de l'année prochaine des personnes haut placé dans la hiérarchie (ceo, pdg, directeur, investisseur, homme politique, manager, surtout les gros 'poissons', ... ) lié à une ou plusieurs entreprises privée ou publique ou association (ou j ai exercé directement ou indirectement), SA MERE est une putt professionnellle qui a baissé avec pleins d hommmes et qui acvzklr tou....
