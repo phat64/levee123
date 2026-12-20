@@ -13,6 +13,11 @@ Pour chaque personne en âge de la retraite (ou grand-père) qui va donner des a
 
 ---
 
+Tant que mon projet à 1 personne avec une note de qualité élevé n est pas sorti,  à partir du 1er janvier 2027, chaque personne qui donnera une ou plusieurs levé de fond à une entreprise ou financera/subventionera une entreprise privée ou publique (de proximité géographique de mon entreprise ou mon ancienne entreprise ou proximité géographique de mes ancien lieu d entreprise/professionnel/travail/mission ou proximité géographique de mon lieu de naissance ou proximité géographique d'établissement scolaire ou j ai étudié depuis ma naissance), SA MERE est une putte professionnelle qi baisse avec plein d hommmes et qui avalr tout le fout... 
+
+(toujours fais a une persone par moi-même et avec une note de qualité élevé comme prévu depuis longtemps)
+
+---
 
 Chaque personne qui a menti négativement volontairement ou autre negativé ou qui a été formé secrètement ou subtitlement (review du travail ou via des entretiens d embauches ou vole de savoir faire ou autre), sa MERE est la reine des puttes ainsi ceux que des dirigeants et des investisseurs et tous les bizness angel de ces entreprises qui vont continuer de financer à ça a partir du 1er janvier 2027.
 
