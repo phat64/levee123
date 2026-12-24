@@ -14,6 +14,15 @@ Tant que mon projet à 1 personne avec une note de qualité élevé n est pas so
 
 ---
 
+A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes élevés sur un ou plusieurs projet(s) sur lesquels j'ai participé dans le passé à plusieurs personnes dans le passé, leur MERE est putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fou si ils continuent à financer / investir / subventionner un ou plusieurs même projets ou une ou plusieurs même entreprise privée(s) ou publique(s) ou j'ai exercé directement ou indirectement
+
+(inclus les subsidiaries de toutes les entreprises dans le monde) 
+
+(motif : engagement non respecté ou fausse information négative sur resultats
+ / performance / competence ou retard / absence de paiement volontaire ou contrat broken / précarité / durée courte ou 'vole' de savoir faire ou 'assimilé à du vole de savoir faire ou de code source' ou 'trop bonne négociation du prix ou des clauses du contrat par rapport aux gains ou résultat ou compétence ou taux de succes' ou sous paiement horaire inclus le temps passé dessus même plusieurs années avant ou autre)
+
+---
+
 Pour chaque personne en âge de la retraite (ou grand-père) qui va donner des aides ou va subventionner ou va financer des sommes élevés à partir de l'année prochaine des personnes haut placé dans la hiérarchie (ceo, pdg, directeur, investisseur, homme politique, manager, surtout les gros 'poissons', ... ) lié à une ou plusieurs entreprises privée ou publique ou association (ou j ai exercé directement ou indirectement), SA MERE est une putt professionnellle qui a baissé avec pleins d hommmes et qui acvzklr tou....
 
 ---
