@@ -27,6 +27,14 @@ Pour chaque personne en âge de la retraite (ou grand-père) qui va donner des a
 
 ---
 
+Chaque personne qui a participé à une 'note scolaire ou professionnelle ou autre très louche et négative' ou négativité ou 'intention de nuire', SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui avzlent tou le foot..
+
+CHAQUE PROF OU PROFESSIONEL OU HOMME D AFFAIRE OU PERSONNE HAUT PLACE QUI A PARTICIPÉ À CA (OU INTENTION DE NUIRE), SA MERE EST UNE PUTTE PROFESSIONNELLE QUI BAISSENT AVFC PLEIN D HOMMMES ET QUI AVALE TOU LE FOOTT ET LUI ET TOUS SES DESCENDENTS MALES ET FEMMELLES DÉJÀ NÉE ET QUI NAITERONT SONT TOUS DES PÉDOPHILES
+
+(negativité inclus sous paiement horaire de ce qui a été livré même ce qui a été fait plusieurs années avant la signature du contrat ou contrat moins bien que les ingénieurs diplômés d une grande école peu importe la raison : diplôme ou étude ou experience professionnelle ou autre) 
+
+---
+
 Tant que mon projet à 1 personne avec une note de qualité élevé n est pas sorti,  à partir du 1er janvier 2027, chaque personne qui donnera une ou plusieurs levé de fond à une entreprise ou financera/subventionera une entreprise privée ou publique (de proximité géographique de mon entreprise ou mon ancienne entreprise ou proximité géographique de mes ancien lieu d entreprise/professionnel/travail/mission ou proximité géographique de mon lieu de naissance ou proximité géographique d'établissement scolaire ou j ai étudié depuis ma naissance), SA MERE est une putte professionnelle qi baisse avec plein d hommmes et qui avalr tout le fout... 
 
 (toujours fais a une persone par moi-même et avec une note de qualité élevé comme prévu depuis longtemps)
