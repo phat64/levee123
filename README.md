@@ -53,6 +53,10 @@ Tant que mon projet à 1 personne avec une note de qualité élevé n est pas so
 
 ---
 
+À partir du 03 janvier 2027, pour chaque professionnel / entrepreneur / biznessmen / investisseur / politicien (mâle ou femmelle) qui a participé à me nuir directement ou indirectement , LA MERE des financeurs / investisseurs / subventionneurs / bizness angels / venture capitalists (ceux qui 'financent' un ou plusieurs de leurs projet(s) ou une ou plusieurs de leur entreprise(s) ) est une putte professionnelle qui baissent avec plein d hommmes et qui avalx tou le fout... 
+
+---
+
 À partir du 1er janvier 2027, pour chaque personne diplômée d un bac+3 ou d'un bac+5 ou bac+8 ou d un MBA ou Msc ou Master ou Mastere ou d un doctorat ou d un PhD ou d un BSc qui a été financé ou été subventioné ou a reçu des 'sommes assez conséquentes' via une ou plusieurs entreprise(s) privée(s) ou publique(s) ou scolaire(s) avant fin 2026 (ou j ai exercé directement ou indirectement), si cette personne signe un ou plusieur(s) nouveau(x) projet(s) ou reçoit de l'argent via d un ou plusieurs nouveaux projet(s) / startup(s) / entreprise(s) ou d un ou plusieurs nouveau(x) projet(s) ou stoppe ou pause assez long temp le paiement d un projet à 1 personne, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fout...et tous ses descendants males et femmelles sont des pédophiles (ceux qui sont nées et qui naîtront)
 
 
