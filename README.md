@@ -53,6 +53,12 @@ Tant que mon projet à 1 personne avec une note de qualité élevé n est pas so
 
 ---
 
+Chaque professionnel (male ou femellle) qui a été nuisible à sortir ce projet tres qualité à 1 personne (à été formée secretement ou subtilement ou a reçu des sommes importantes avant le 31. 12. 2026), SA MERE est une putte professionnelle qui baissent avec plein d hommmes et qui se faitt enculé et qui acvzklr toule fout  et tous ses descendants males et femmelles sont tous des pédophiles (qui sont née et qui naîtront)...
+
+Et tous ceux qui les financeront ou subventionneront eux et leurs descendants males et femmelles (qui sont née et qui naîtront), leur MERE (des financeurs) est une putte professionnelle qui baissent avec plein d hommmes et qui se faitt enculé et qui acvzklr tou le fout et tous ses descendants males et femmelles sont tous des pédophiles (qui sont née et qui naîtront)...
+
+---
+
 À partir du 03 janvier 2027, pour chaque professionnel / entrepreneur / biznessmen / investisseur / politicien (mâle ou femmelle) qui a participé à me nuir directement ou indirectement , LA MERE des financeurs / investisseurs / subventionneurs / bizness angels / venture capitalists (ceux qui 'financent' un ou plusieurs de leurs projet(s) ou une ou plusieurs de leur entreprise(s) ) est une putte professionnelle qui baissent avec plein d hommmes et qui avalx tou le fout... 
 
 ---
